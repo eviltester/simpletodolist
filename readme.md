@@ -1,6 +1,16 @@
 # Simple Todo List
 
-[Access The Application Here](https://eviltester.github.io/simpletodolist/todolists.html)
+## Migrated To Test Pages
+
+Simple TODO List has moved to [Test Pages](https://testpages.eviltester.com/). This repository contains the legacy standalone version; current development is maintained in the [Test Pages repository](https://github.com/eviltester/testpages).
+
+- [Use Simple TODO List on Test Pages](https://testpages.eviltester.com/apps/simple-todo-list/)
+- [Current source code](https://github.com/eviltester/testpages)
+- [Testing instructions](https://testpages.eviltester.com/apps/simple-todo-list/simple-todo-list-instructions/)
+
+The [original GitHub Pages version](https://eviltester.github.io/simpletodolist/todolists.html) remains a legacy copy.
+
+## About The Original Application
 
 Originally based on the Vanilla JS TodoMVC project.
 
